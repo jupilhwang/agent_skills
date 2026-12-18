@@ -39,7 +39,7 @@ The user supplies the goal and scope. The main agent owns the work from planning
 
 > **AUTO-FLOW**: `PLAN → DO → CHECK → ACT → SCRIBE`. When implementation is authorized, the main agent starts DO after PLAN, advances each phase, and returns from `ITERATE` to DO or `RE-PLAN` to PLAN without routine approval. Run RETROSPECTION at close-out after `STANDARDIZE` or `ESCALATE`.
 
-Pause for the user's decision when the request is plan-only, required authorization is missing, the plan conflicts with existing code, tests, or docs, a material scope decision needs the user, or `ESCALATE` applies. Use safe, reversible choices to resolve routine uncertainties. Continue any independent authorized work while a decision is pending. Commit, merge, push, tag, and version bump only when the user asks. Never push or merge to `main` on your own.
+Pause for the user's decision when the request is plan-only, required authorization is missing, or a material scope or outcome decision remains unresolved. Resolve conflicts with current code, tests, or docs within the user's stated intent when the expected outcome is clear. Use safe, reversible choices for routine uncertainties. Continue independent authorized work while a decision is pending. Commit, merge, push, tag, and version bump only when the user asks. Never push or merge to `main` on your own.
 
 ### 1. PLAN: Analyze & Plan (7-15 min)
 - **Analysis**: Examine codebase, define achievable objectives, explore approaches
@@ -54,14 +54,15 @@ Pause for the user's decision when the request is plan-only, required authorizat
 - **Intent and scope**: Derive acceptance criteria from the user's request and constraints. Compare PLAN and delivery to both. Require a criterion or concrete prerequisite for each material change. Flag unnecessary code, tests, docs, configuration, or process.
 - **Counterexamples**: Check the normal user path and relevant edge, failure, and regression cases. Ask whether the check would still pass with missing, partial, or wrong delivery. Require exact counts for numerical goals and observable criteria for other goals. Separate wiring from outcome coverage. State the limits of sampling.
 - **Independent review**: When available for non-trivial work, give the read-only `pdca-checker` the request, PLAN, and baseline. The main agent audits its evidence and decides status. When unavailable, check directly and disclose the lack of independence.
+- **Evidence**: Record the command or source, the path exercised, the expected and actual result, and relevant gaps. Preserve failing tests and distinguish outcome evidence from wiring checks.
 - **Status**: Use `FAIL` for demonstrated material defects, unmet requirements, or unnecessary changes with meaningful cost or risk. Use `CHECK PARTIAL n/N` for missing or inconclusive evidence, or `CHECK PARTIAL` if coverage has no denominator. Use `CHECK ok` only with valid evidence for every required outcome, scope constraint, and relevant regression, and no open material finding.
 
 ### 4. ACT: Decision & Direction (2-5 min)
 - **Decision Gate**: Analyze CHECK results and decide next path. ACT does NOT implement fixes.
 - **STANDARDIZE**: CHECK proves the goal is met → run section 5
-- **ITERATE**: CHECK PARTIAL or FAIL, bounded defect within scope → prepare fix directives, route to DO (no hard cap; checkpoint every 3rd iteration)
+- **ITERATE**: CHECK PARTIAL or FAIL, bounded defect within scope → prepare fix directives and route to DO. Record changes in the evidence and avoid repeating an approach that has stalled.
 - **RE-PLAN**: CHECK PARTIAL or FAIL reveals a design flaw or new dependency → revise PLAN, state the change, and continue within the authorized goal. Obtain user input when the change requires a material expansion of scope or other authorization.
-- **ESCALATE**: same failure repeats 3 times in a row → stop, present real output, attempts per iteration, a hypothesis, and options to the user
+- **ESCALATE**: if user input or authorization is needed, or no safe in-scope alternative remains, report the blocker, evidence, attempts, and decision needed. Keep independent work moving.
 - **Scribe and handover**: Record each ACT decision and next action. On a session or task handover, save a checkpoint in `docs/handover.md` or OpenKB. Use `pdca-act` for the choice of medium and the resume checks.
 
 ### 5. STANDARDIZE: Close Out (2-5 min)
@@ -108,7 +109,7 @@ During PLAN, choose which tasks the active session can complete directly and whi
 - STANDARDIZE if CHECK proves the goal → close out (section 5)
 - ITERATE if fixable within scope → prepare directives and route to DO
 - RE-PLAN if scope/design issue found → revise PLAN and route to DO
-- ESCALATE if the same failure repeats 3 times in a row → present options to user
+- ESCALATE when no safe approach remains or further progress needs the user's input or authorization
 
 **RETROSPECTION at end of cycle:**
 - After successful completion
@@ -129,7 +130,7 @@ Each PDCA phase benefits from specific MCP tools:
 
 | Phase | MCP Tools | Purpose |
 |-------|-----------|---------|
-| Plan | `sequential-thinking`, `Grep`/`Glob` tools, `remem search` | Problem decomposition, find existing patterns |
+| Plan | Focused search and the project's configured knowledge store | Problem decomposition, find existing patterns |
 | Do | `context7`, `Bash`, `Read`, `Write`, `Edit` | Implementation with API docs, code editing |
 | Check | `pdca-checker` agent, `code-review` skill, `Bash` | Independent verification, test execution, code review |
 | Act | `docs/tasks.md`, `docs/handover.md` or OpenKB | Analyze CHECK results, record the next phase, hand over when needed |

@@ -39,9 +39,9 @@ The global CLAUDE.md / AGENTS.md rules take precedence over this skill.
 | `CHECK ok`: all required outcomes, scope constraints, and relevant regressions have valid evidence, with no open material finding | **STANDARDIZE** | Close out (below) | No |
 | `PARTIAL` or `FAIL`, bounded defect or evidence gap within scope, including excess work that can be removed | **ITERATE** | DO (with fix directives) | No |
 | `PARTIAL` or `FAIL`, design flaw, new dependency, or scope conflict | **RE-PLAN** | PLAN, then DO | Continue within scope. Ask when a material change needs user authorization. |
-| Same failure repeats 3 times in a row | **ESCALATE** | Present to User | Yes |
+| No safe path remains, or further progress requires user input or authorization | **ESCALATE** | Record the blocker and continue independent work | When a user decision can unblock progress |
 
-> **Iteration policy:** ITERATE has no hard cap. Every 3rd iteration, write a one-line checkpoint: failures resolved, persisting, or regressed. ESCALATE triggers only on stagnation — the same failure set unchanged across 3 consecutive iterations. Any resolved or new failure resets the counter.
+> **Iteration policy:** Use the evidence to stop repeating an approach that has stalled. Three unchanged results are a signal to reassess. If a different safe approach can satisfy the goal, RE-PLAN and continue. Otherwise record the blocker, what was tried, and any decision required. Continue independent work while the blocked task waits.
 
 ## STANDARDIZE Close-Out
 
@@ -55,7 +55,7 @@ The global CLAUDE.md / AGENTS.md rules take precedence over this skill.
 1. Receive CHECK results with per-item evidence
 2. Audit the evidence against the user request and constraints. Check exact counts or observable criteria. Treat missing proof as PARTIAL and demonstrated material problems as FAIL. A passing test suite cannot override a scope finding.
 3. If not `CHECK ok`: classify — within scope vs scope/design issue
-4. If not `CHECK ok`: compare current failures against the previous 2 iterations to detect stagnation
+4. If CHECK is incomplete or failed, compare the current evidence with prior attempts and identify an approach that could change the result.
 5. Select path from matrix
 6. Write the Scribe checkpoint before routing to the next phase.
 7. Dispatch to next phase
@@ -108,7 +108,7 @@ digraph act_decision {
     "CHECK results received" [shape=doublecircle];
     "CHECK ok?" [shape=diamond];
     "Fixable within scope?" [shape=diamond];
-    "Same failure 3x in a row?" [shape=diamond];
+    "Safe path within scope?" [shape=diamond];
     "STANDARDIZE" [shape=box, style=filled, fillcolor=lightgreen];
     "ITERATE → DO" [shape=box, style=filled, fillcolor=lightyellow];
     "RE-PLAN → PLAN → DO" [shape=box, style=filled, fillcolor=peachpuff];
@@ -116,9 +116,9 @@ digraph act_decision {
 
     "CHECK results received" -> "CHECK ok?";
     "CHECK ok?" -> "STANDARDIZE" [label="yes"];
-    "CHECK ok?" -> "Same failure 3x in a row?" [label="no"];
-    "Same failure 3x in a row?" -> "ESCALATE" [label="yes"];
-    "Same failure 3x in a row?" -> "Fixable within scope?" [label="no"];
+    "CHECK ok?" -> "Safe path within scope?" [label="no"];
+    "Safe path within scope?" -> "ESCALATE" [label="no"];
+    "Safe path within scope?" -> "Fixable within scope?" [label="yes"];
     "Fixable within scope?" -> "ITERATE → DO" [label="yes"];
     "Fixable within scope?" -> "RE-PLAN → PLAN → DO" [label="no"];
 }
