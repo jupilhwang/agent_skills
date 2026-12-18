@@ -1,5 +1,21 @@
 # Tasks
 
+## Simplify shared agent instructions
+
+Goal: `AGENTS.md` and `~/.claude/CLAUDE.md` apply the same concise rules for autonomous execution, task worktrees, evidence, and user authorization.
+
+Facts: `baseline_revision` is `a69a4bc8e38ef069e1b874d1058f80601e62cb00`. Both instruction files duplicate the PDCA workflow. The Claude file also has installer-managed blocks and browser settings. The shared skills own the phase and handover details.
+
+Design: S — the instruction files state common constraints and the skills own procedure. O — verification scales with risk and scope. L — both clients use the same PDCA decisions. I — ask for decisions that need authority. D — preserve existing project, Git, and tool boundaries.
+
+1. Replace duplicated process and writing rules with a common core. Preserve Claude's managed blocks and browser settings, and retain the Salesforce profile constraints in project scope.
+2. Align the shared PDCA skills on recoverable conflicts, stalled approaches, and independent work.
+3. Compare both files and their baselines, verify the managed sections exactly, and check routine continuation, task isolation, evidence, and authorization cases. Repair any conflicting instruction before close-out.
+
+Scribe: Direct CHECK confirmed the two files contain identical shared guidance. Claude's installer-managed and browser sections and the Salesforce profile details match their original bytes. The ACT graph parsed, and the diff passed whitespace checks. The independent checker remains unavailable under the sandbox's Anthropic network restriction. ACT decision: STANDARDIZE. Next action: publish the repository changes as authorized. The home-directory Claude file remains local.
+
+Retrospective: The shared procedure now lives in the PDCA skills, so future workflow changes can update one source while keeping both clients' project and tool settings intact.
+
 ## Make PDCA autonomous within the authorized scope
 
 Goal: Given an authorized implementation goal, the main session plans, dispatches work, verifies the combined outcome, and loops to completion without routine approval or manual phase handoffs.
