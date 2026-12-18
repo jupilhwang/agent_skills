@@ -1,0 +1,7 @@
+# Preferred slide design system
+
+Use [design-template.yaml](design-template.yaml) as the canonical token and common-frame specification. It documents which values were measured from the provided joint-brand template and which are recommendations. Scale its 20 × 11.25 inch coordinates and typography together for other 16:9 canvases. Accommodate the actual content and prevent collisions, especially between long titles and the logo area. For another aspect ratio, adapt the grid rather than blindly scaling coordinates.
+
+Use a white canvas, left-aligned title and optional subtitle, generous spacing, and grayscale for text, rules, diagrams, tables and cards. Express hierarchy with size, weight and whitespace; use one or two accent colors per slide. The YAML has exactly ten distinct authored colors: five neutrals and five brand-derived accents; repeated aliases do not add colors. Count distinct rendered color values including tints and transparency composites across the whole deck. Preserve intrinsic colors of logos, photos and product screenshots; do not count antialiasing. Other user-provided visual requirements take precedence.
+
+The joint Informatica/Salesforce logo is not bundled: reuse a supplied original asset only when relevant and available. Do not fabricate a brand asset or insert it into unrelated decks. Use the preferred Korean and Latin font fallbacks from the YAML, verify availability and review line breaks. Use sufficient contrast and visually inspect every slide at presentation size.

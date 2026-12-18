@@ -1,0 +1,77 @@
+{
+ "defaults": {
+  "author_first": "Paw & Page",
+  "author_last": "Press",
+  "low_content": true,
+  "isbn": "none (free KDP ID)",
+  "ink": "Black & white",
+  "paper": "White",
+  "bleed": true,
+  "finish": "Matte",
+  "prices": {
+   "USD": "9.99",
+   "GBP": "7.99",
+   "EUR": "9,99",
+   "SEK": "110,00"
+  },
+  "action": "SAVE AS DRAFT ONLY. DO NOT PUBLISH."
+ },
+ "books": {
+  "<slug>": {
+   "title": "",
+   "subtitle": "REQUIRED - never leave empty (e.g. Pocket Golf Scorebook and Stats Tracker for 30 Rounds)",
+   "trim": "6x9",
+   "pages": 110,
+   "interior": "<slug>_6x9_110p.pdf",
+   "cover": "<slug>_COVER_6x9_110p.pdf",
+   "desc": "<p><b>Hook line.</b></p>\n<p>Problem and promise...</p>\n<h4>Section</h4>\n<ul><li><b>Page type</b>: what it records</li></ul>\n<h4>Details</h4>\n<ul><li>6 x 9 in, 110 pages, matte cover</li></ul>",
+   "keywords": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "categories": [
+    "",
+    "",
+    ""
+   ],
+   "ai_disclosure": {
+    "images": "None | One or a few AI-generated images, with minimal or no editing",
+    "tool": "",
+    "text": "None",
+    "translation": "None"
+   },
+   "aplus": {
+    "images": [
+     "APLUS_<slug>_1_1940x1200.jpg",
+     "APLUS_<slug>_2_1940x1200.jpg",
+     "APLUS_<slug>_3_1940x1200.jpg"
+    ],
+    "modules": [
+     {
+      "headline": "",
+      "alt": "",
+      "subhead": "",
+      "body": ""
+     },
+     {
+      "headline": "",
+      "alt": "",
+      "subhead": "",
+      "body": ""
+     },
+     {
+      "headline": "",
+      "alt": "",
+      "subhead": "",
+      "body": ""
+     }
+    ]
+   }
+  }
+ }
+}

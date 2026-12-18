@@ -1,0 +1,278 @@
+{
+ "layout": "spread",
+ "slug": "dex-little-dragon-TITLE-SLUG",
+ "assets": "dexN",
+ "title_main": "Dex the Little Dragon",
+ "title_sub": "and the ...",
+ "subtitle": "A Story About ...",
+ "dedication": "For every little reader<br>who ...",
+ "talk": [
+  "Question 1?",
+  "Question 2?",
+  "Question 3?",
+  "Question 4?",
+  "Question 5?"
+ ],
+ "draw_title": "Draw Your ...",
+ "draw_prompt": "My ... is ________________",
+ "end_line": "One line that sums up the story.",
+ "back_headline": "A question that hooks the reader?",
+ "back_paras": [
+  "What happens, no spoilers, 2-3 sentences.",
+  "A warm read-aloud story about ..., with big, easy-to-read words and a color picture on every spread."
+ ],
+ "ages": "For ages 3 to 6",
+ "cover_top": "#f7d9a8",
+ "title_color": "#24502c",
+ "sub_color": "#b83f10",
+ "cover_scene": "FRONT COVER, square 1:1. Dex ... IMPORTANT: leave the top 25% as calm empty sky, the title is overlaid there.",
+ "props_scene": "PROP REFERENCE SHEET: every recurring object drawn once, same size, side by side on plain cream, no characters.",
+ "places_scene": "PLACES REFERENCE SHEET: grid of 4-6 small landscape establishing pictures, one per place, no characters.",
+ "bible": {
+  "props": [
+   {
+    "id": "PROP_ID",
+    "name": "name",
+    "desc": "one fixed description; the same words every time"
+   }
+  ],
+  "places": [
+   {
+    "id": "PLACE_ID",
+    "name": "name",
+    "desc": "one fixed description: landmarks, colors, plants"
+   }
+  ],
+  "time": {
+   "morning": "soft yellow light, pale blue sky",
+   "day": "bright sun, light blue sky",
+   "evening": "warm golden light, pink and lavender sky",
+   "night": "deep blue sky with stars, warm lantern glow"
+  }
+ },
+ "meet": {
+  "scene": "MEET THE FRIENDS wide picture: Dex and Finn in the left third, Pip in the right third, standing in a sunny meadow, center band empty flowers, top 30% calm sky.",
+  "cards": [
+   {
+    "name": "Dex",
+    "text": "A little green dragon with a tiny spark.",
+    "color": "#3c8a48",
+    "side": "L",
+    "zone": "bottom-outer"
+   },
+   {
+    "name": "Finn",
+    "text": "A clever fox who ...",
+    "color": "#e0662f",
+    "side": "L",
+    "zone": "bottom-inner",
+    "w": 170
+   },
+   {
+    "name": "Pip",
+    "text": "A small bunny who ...",
+    "color": "#8a7f9a",
+    "side": "R",
+    "zone": "bottom-inner"
+   }
+  ]
+ },
+ "cover_circle_spread": 8,
+ "belongs_spread": 6,
+ "spreads": [
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 1: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 2: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 3: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 4: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 5: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 6: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 7: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 8: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 9: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 10: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 11: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  },
+  {
+   "place": "PLACE_ID",
+   "time": "morning|day|evening|night",
+   "props": [],
+   "scene": "SPREAD 12: wide scene; characters in the left/right thirds, big calm sky or ground where the text goes; nothing important in the center 16%",
+   "text": {
+    "text": "Two short sentences, up to about 150 characters (about 25 words).",
+    "side": "L",
+    "zone": "top-outer",
+    "w": 440
+   }
+  }
+ ],
+ "aplus_art": [
+  {
+   "kind": "cover",
+   "kicker": "A PICTURE BOOK FOR AGES 3 TO 6",
+   "headline": "Hook question?",
+   "checks": [
+    "Point 1",
+    "Point 2",
+    "Point 3",
+    "Point 4"
+   ],
+   "bg": [
+    "#fff8ea",
+    "#f6ead2"
+   ]
+  },
+  {
+   "kind": "spread",
+   "spread": 3,
+   "kicker": "KICKER",
+   "headline": "Headline",
+   "sub": "One line.",
+   "bg": [
+    "#eef4ff",
+    "#dce9fb"
+   ]
+  },
+  {
+   "kind": "spread",
+   "spread": 6,
+   "kicker": "KICKER",
+   "headline": "Headline",
+   "sub": "One line.",
+   "bg": [
+    "#fff3d6",
+    "#ffe3a8"
+   ]
+  },
+  {
+   "kind": "spread",
+   "spread": 10,
+   "kicker": "KICKER",
+   "headline": "Headline",
+   "sub": "One line.",
+   "bg": [
+    "#f4f0ff",
+    "#e3dcf7"
+   ]
+  }
+ ]
+}

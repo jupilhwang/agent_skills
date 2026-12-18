@@ -1,0 +1,34 @@
+category,method_name,description,output_pattern
+core,First Principles Analysis,"Break down to fundamental truths, rebuild from ground up. Use when assumptions need challenging.",analysis -> fundamentals -> rebuild -> insights
+core,5 Whys Deep Dive,"Iteratively ask 'why' to uncover root causes. Use for debugging decisions or understanding rationale.",problem -> why1 -> why2 -> why3 -> why4 -> why5 -> root_cause
+core,Socratic Questioning,"Guide through questions to expose gaps in reasoning. Use for validating logic or exploring alternatives.",claim -> question -> examination -> refined_understanding
+core,Critique and Refine,"Direct critical assessment followed by improvement suggestions. Use for iterative quality improvement.",content -> critique -> suggestions -> refined_version
+core,Explain Reasoning,"Force explicit articulation of reasoning chain. Use when logic needs to be made transparent.",conclusion -> reasoning_chain -> assumptions -> validation
+core,Expand or Contract for Audience,"Adjust detail level for different audiences. Use when content needs to serve multiple stakeholders.",content -> audience_analysis -> adjusted_version
+collaboration,Stakeholder Round Table,"Simulate multiple stakeholder perspectives discussing the content.",stakeholder_views -> conflicts -> alignment -> consensus
+collaboration,Expert Panel Review,"Assemble virtual experts from relevant domains to evaluate work.",expert1_view -> expert2_view -> synthesis -> recommendations
+collaboration,Debate Club Showdown,"Take opposing positions to stress-test ideas and uncover blind spots.",proposition -> opposition -> rebuttal -> resolution
+collaboration,User Persona Focus Group,"Create realistic user personas to evaluate from end-user perspective.",personas -> reactions -> pain_points -> improvements
+collaboration,Cross-Functional War Room,"Simulate frontend, backend, ops, security reviewing together.",team_perspectives -> conflicts -> tradeoffs -> unified_plan
+collaboration,Good Cop Bad Cop,"Alternate between supportive and critical analysis to find balanced truth.",supportive_view -> critical_view -> balanced_assessment
+technical,Architecture Decision Records,"Evaluate through structured ADR format (context, decision, consequences).",context -> options -> decision -> consequences
+technical,Rubber Duck Debugging Evolved,"Force line-by-line explanation of logic to surface hidden assumptions.",code -> explanation -> hidden_assumptions -> fixes
+technical,Algorithm Olympics,"Compare multiple algorithmic approaches for the same problem.",approaches -> benchmarks -> tradeoffs -> winner
+technical,Security Audit Personas,"Review through hacker, compliance officer, and security architect lenses.",attacker_view -> compliance_view -> architect_view -> mitigations
+technical,Performance Profiler Panel,"Analyze through load tester, DBA, and infrastructure engineer perspectives.",bottlenecks -> measurements -> optimizations -> validation
+risk,Pre-mortem Analysis,"Imagine the project has failed - work backward to identify what went wrong.",future_failure -> causes -> prevention -> updated_plan
+risk,Failure Mode Analysis,"Systematically identify how each component could fail and assess impact.",components -> failure_modes -> severity -> mitigations
+risk,Challenge from Critical Perspective,"Aggressively challenge every assumption and claim.",claims -> challenges -> evidence -> revised_claims
+risk,Identify Potential Risks,"Systematic risk identification across technical, business, and operational dimensions.",risk_categories -> specific_risks -> likelihood_impact -> mitigation
+risk,Chaos Monkey Scenarios,"Simulate random failures to test system resilience and recovery.",failure_scenarios -> system_response -> gaps -> hardening
+competitive,Red Team vs Blue Team,"Attack team finds vulnerabilities, defense team proposes mitigations.",red_attack -> blue_defense -> escalation -> hardened_result
+competitive,Shark Tank Pitch,"Present and defend the solution to skeptical evaluators.",pitch -> tough_questions -> defense -> refinement
+competitive,Code Review Gauntlet,"Run through multiple focused review passes (security, performance, maintainability).",pass1_security -> pass2_performance -> pass3_maintainability -> unified_findings
+creative,SCAMPER Method,"Apply Substitute, Combine, Adapt, Modify, Put to other use, Eliminate, Reverse.",S -> C -> A -> M -> P -> E -> R -> best_ideas
+creative,Reverse Engineering,"Start from desired outcome and work backward to determine requirements.",outcome -> reverse_steps -> requirements -> implementation_path
+creative,What If Scenarios,"Explore alternative scenarios to stress-test design decisions.",scenario1 -> scenario2 -> scenario3 -> design_implications
+advanced,Tree of Thoughts,"Explore multiple reasoning branches simultaneously, evaluate, and prune.",branches -> evaluation -> pruning -> best_path
+advanced,Self-Consistency Validation,"Generate multiple independent solutions, check for agreement.",solution1 -> solution2 -> solution3 -> consistency_check -> best_answer
+advanced,Meta-Prompting Analysis,"Analyze the approach being used and suggest better framing.",current_approach -> meta_analysis -> reframing -> improved_approach
+research,Thesis Defense Simulation,"Present content as a thesis and defend against committee challenges.",thesis -> challenge1 -> defense1 -> challenge2 -> defense2 -> strengthened_thesis
+research,Comparative Analysis Matrix,"Systematically compare against alternatives using weighted criteria.",options -> criteria -> scoring -> recommendation

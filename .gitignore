@@ -1,0 +1,15 @@
+# Local editor, CLI, and installer state
+.DS_Store
+.sf/
+.claude/settings.local.json
+/.skill-lock.json
+/skills/ego-browser
+
+# Metadata examples marked Company Confidential
+/skills/platform-metadata-api-context-get/assets/metadata_api/BatchCalcJobDefinition.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/BatchProcessJobDefinition.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/ClaimFinancialSettings.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/LoyaltyProgramSetup.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/MarketingAppExtension.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/PublicKeyCertificate.json
+/skills/platform-metadata-api-context-get/assets/metadata_api/WarrantyLifeCycleMgmtSettings.json

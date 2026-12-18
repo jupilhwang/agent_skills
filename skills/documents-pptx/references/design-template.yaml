@@ -1,0 +1,82 @@
+version: '1.3'
+name: Informatica + Salesforce 공통 슬라이드 템플릿
+source: '첨부 브랜드 PPTX 및 참고 이미지의 구성. 이미지 색상은 사용하지 않음.'
+canvas:
+  aspect_ratio: '16:9'
+  size_in: [20, 11.25]
+  origin: top_left
+  scaling: '다른 16:9 크기에서는 좌표와 글자 크기를 비례 조정한다.'
+colors:
+  policy:
+    total_palette_limit: 10
+    accent_limit: 5
+    per_slide: '본문은 무채색, 강조색은 슬라이드당 1–2개 권장.'
+    counting: '덱 전체 고유 색상 기준. 틴트와 투명도 합성색도 포함; 로고·사진·제품 화면과 안티앨리어싱은 제외.'
+    contrast: '작은 글자는 배경 대비 4.5:1 이상.'
+  neutrals:
+    white: '#FFFFFF'
+    text_primary: '#242424'
+    text_secondary: '#595959'
+    line: '#D6D6D6'
+    surface: '#F3F3F3'
+  accents:
+    informatica_orange: '#FF4D00'
+    informatica_orange_alt: '#FE7F01'
+    joint_navy: '#001E5B'
+    salesforce_blue: '#066AFE'
+    salesforce_cloud: '#CFE9FE'
+typography:
+  fonts:
+    korean: ['Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', 'sans-serif']
+    latin: ['Salesforce Sans', 'Arial', 'sans-serif']
+  styles:
+    title: {size_pt: 54, weight: bold, color: joint_navy, max_lines: 2}
+    subtitle: {size_pt: 36, color: text_primary}
+    section_heading: {size_pt: 30, weight: bold, color: text_primary}
+    body: {size_pt: 30, min_pt: 24, color: text_primary, line_spacing: 1.15}
+    caption: {size_pt: 20, color: text_secondary}
+    footer: {size_pt: 14, color: text_secondary}
+common_frame:
+  scope: '일반 본문. 표지·간지·마무리는 별도 구성.'
+  units: '인치; x, y, w, h. 제목·부제는 로고 충돌을 피하도록 조정한 권장값.'
+  title: {x: 0.94, y: 0.92, w: 14.45, h: 0.94}
+  subtitle: {x: 0.94, y: 1.94, w: 14.45, h: 0.83, optional: true}
+  content: {x: 0.94, y: 3.08, w: 18.12, h: 6.92}
+  brand_mark: {x: 15.76, y: 0.86, w: 3.37, h: 0.83}
+  footer: {x: 0.94, y: 10.51, w: 18.12, h: 0.47}
+  rules:
+    - '제목과 본문은 좌측 정렬하고, 두 줄 제목은 아래 요소를 이동해 겹침을 방지한다.'
+    - '로고는 관련된 경우 제공된 원본을 사용하고 비율을 유지한다. 푸터는 좌측 출처, 우측 페이지 번호를 권장한다.'
+    - '진행 경로와 하단 곡선은 기본적으로 사용하지 않는다.'
+layout_variants:
+  one_column: '전체 본문, 표 또는 다이어그램'
+  two_columns:
+    boxes_in: [{x: 0.94, y: 3.08, w: 8.74, h: 6.92}, {x: 10.31, y: 3.08, w: 8.74, h: 6.92}]
+  three_columns:
+    boxes_in: [{x: 0.94, y: 3.08, w: 5.62, h: 6.91}, {x: 7.19, y: 3.08, w: 5.62, h: 6.91}, {x: 13.44, y: 3.08, w: 5.62, h: 6.91}]
+  cards: [2, 4, 5]
+components:
+  card: {fill: surface, border: line, corner_radius_in: 0.14, padding_in: 0.25}
+  table: '굵은 헤더, 얇은 회색 구분선, 동일 기준 행 정렬. 셀 내용은 짧게.'
+  chart: '회색 기본, 핵심 데이터만 강조색. 직접 레이블 또는 패턴 사용.'
+  icons: '일관된 크기와 선 두께의 단색 아이콘을 라벨 가까이 배치.'
+  connectors: '회색을 기본으로 실제 흐름과 관계만 화살표로 표시.'
+  images: '관련 그림·제품 화면을 읽기 쉽게 배치하고 원본 비율을 유지.'
+body_authoring:
+  writing:
+    - '제목에 주제나 주장, 부제에 맥락이나 결론을 담는다.'
+    - '짧은 소제목과 문장으로 한 항목에 한 가지 생각을 쓴다. 핵심어는 굵기로 강조한다.'
+    - '패널은 소제목 → 도식 또는 핵심 내용 → 보충 설명 순으로 정렬한다.'
+    - '그룹당 2–4개 항목, 항목당 1–2줄을 권장한다. 과밀하면 슬라이드를 나눈다.'
+    - '필요하면 하단에 결론 또는 기대 효과를 한 문장으로 정리한다.'
+  layout_patterns:
+    three_step: '동일 폭 3열: 단계명 → 목표 → 도식 → 설명.'
+    flow_and_comparison: '상단 흐름도와 하단 공통 기준 비교표.'
+    layered_architecture: '좌측 계층과 관계; 우측 세부 도식 또는 사례.'
+    complementary_approaches: '대칭 패널에서 접근·흐름·특징을 비교하고 관계를 요약.'
+    before_after: '현재와 목표를 같은 기준으로 비교하고 영향과 결론을 제시.'
+    problem_solution: '문제와 해결책을 행별로 대응하고 하단에 기대 가치를 정리.'
+quality_checks:
+  - '제목·로고·본문·푸터가 겹치지 않고 투사 시 읽히는지 확인.'
+  - '전체 팔레트 10색 이하, 무채색 중심, 텍스트와 도형의 충분한 대비 확인.'
+  - '색상 외에도 텍스트·모양으로 의미를 전달하고 로고 원본을 유지.'
