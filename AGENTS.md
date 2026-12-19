@@ -12,6 +12,7 @@
 - Once implementation is authorized, advance through PLAN, DO, CHECK, ACT, and Scribe without routine approval. Continue ITERATE and RE-PLAN within the authorized scope. When an approach stalls, change the approach or isolate the obstacle and continue independent work. Escalate when further progress requires the user or no safe path remains.
 - Use Red–Green–Refactor where a practical behavioral test exists. Apply SOLID when the design warrants it. Verify the normal path, relevant regressions, and the combined result of delegated changes. Use the read-only `pdca-checker` for material changes when available. If checking directly, disclose the evidence and its limits. Close successfully only when CHECK proves the goal.
 - Use the shared ACT guidance for Scribe and the close-out retrospective. Hand over to another session or owner through `docs/handover.md` or OpenKB. Verify the recorded task and Git state before resuming. Keep reusable lessons in the existing project record or configured knowledge store when relevant.
+- Verify stored memories: when recording a checkable prediction, decision, or lesson in OpenKB, set `prediction`, `verify_by` (YYYY-MM-DD or RFC 3339), and leave `outcome` unset or `pending`. At session start and close-out, run `openkb doctor` and resolve due items with `openkb memory update --label <label> --outcome "<result>"`; do not let expired verification items go unchecked.
 
 ## Git and authorization
 

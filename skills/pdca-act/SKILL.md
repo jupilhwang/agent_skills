@@ -47,8 +47,9 @@ The global CLAUDE.md / AGENTS.md rules take precedence over this skill.
 
 1. Review relevant CI and record follow-ups only when needed.
 2. Finalize the Scribe checkpoint and run the retrospective below.
-3. Conventional Commit on a feature branch, only when the user asks. Never force-push `main`, never `--no-verify`, never merge to `main` on your own.
-4. Clean up branches and worktrees only with user authorization.
+3. Check memory verification: run `openkb doctor` and resolve due items with `openkb memory update --label <label> --outcome "<result>"`.
+4. Conventional Commit on a feature branch, only when the user asks. Never force-push `main`, never `--no-verify`, never merge to `main` on your own.
+5. Clean up branches and worktrees only with user authorization.
 
 ## Decision Process
 
@@ -74,7 +75,7 @@ On resume, read the handover from the selected medium and read the task plan. Fo
 
 ## Retrospective
 
-At `STANDARDIZE` or when an `ESCALATE` ends the current attempt, record a short retrospective once. Compare goal to actual outcome, identify what helped and what caused material rework or blocked progress, and record one actionable improvement when the evidence supports one. Keep the retrospective with the close-out record. Promote a reusable lesson to an existing `docs/lessons.md` or a configured knowledge store when applicable. A pause with unfinished work needs a handover. Do the retrospective when the attempt actually closes.
+At `STANDARDIZE` or when an `ESCALATE` ends the current attempt, record a short retrospective once. Compare goal to actual outcome, identify what helped and what caused material rework or blocked progress, and record one actionable improvement when the evidence supports one. Keep the retrospective with the close-out record. Promote a reusable lesson to an existing `docs/lessons.md` or a configured knowledge store when applicable. If the retrospective produces a checkable prediction or follow-up, store it with `prediction`, `verify_by`, and an unset or `pending` `outcome`. A pause with unfinished work needs a handover. Do the retrospective when the attempt actually closes.
 
 ## Documentation Template
 

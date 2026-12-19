@@ -74,6 +74,7 @@ Pause for the user's decision when the request is plan-only, required authorizat
 ### 6. RETROSPECTION: Learn & Record
 - **Close-out**: Run the retrospective in `pdca-act` once when STANDARDIZE or ESCALATE closes the attempt. Record the goal versus the outcome, what helped or blocked progress, and a specific improvement when supported by evidence.
 - **Lessons**: Promote reusable lessons to an existing `docs/lessons.md` or the configured knowledge store under its memory rules.
+- **Memory verification**: Run `openkb doctor` (or the configured memory engine's equivalent) and resolve due verification blocks with `openkb memory update --label <label> --outcome "<result>"`. Record any new checkable prediction or follow-up with `prediction`, `verify_by`, and an unset or `pending` `outcome`.
 - **PDCA Report**: Keep the report inline unless the user or project requires a file.
 
 ## Task Orchestration
@@ -135,7 +136,7 @@ Each PDCA phase benefits from specific MCP tools:
 | Check | `pdca-checker` agent, `code-review` skill, `Bash` | Independent verification, test execution, code review |
 | Act | `docs/tasks.md`, `docs/handover.md` or OpenKB | Analyze CHECK results, record the next phase, hand over when needed |
 | Standardize | `Bash` (git, on user request), `Edit` | Follow-ups, commit on a feature branch, cleanup |
-| Retrospection | Project close-out record and configured knowledge store | Record outcome, causes, and reusable lessons |
+| Retrospection | Project close-out record and configured knowledge store | Record outcome, causes, and reusable lessons; verify due memory items |
 
 ---
 
