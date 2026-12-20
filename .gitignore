@@ -13,3 +13,6 @@
 /skills/platform-metadata-api-context-get/assets/metadata_api/MarketingAppExtension.json
 /skills/platform-metadata-api-context-get/assets/metadata_api/PublicKeyCertificate.json
 /skills/platform-metadata-api-context-get/assets/metadata_api/WarrantyLifeCycleMgmtSettings.json
+
+# Runtime lock/state
+/plugins/.opencode/

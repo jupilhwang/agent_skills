@@ -1,6 +1,6 @@
 # brainstorming
 
-Structured ideation for underdefined Salesforce demo, account, solution, or presentation work.
+Structured ideation for underdefined product, demo, account, solution, or presentation work.
 
 ## Quick Start
 

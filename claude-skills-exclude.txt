@@ -1,56 +1,11 @@
 # Skills hidden from Claude Code only (Codex/OpenCode still read ~/.agents/skills).
 # Format: <skill-dir>  # reason. Rebuild the view with: ~/.agents/bin/sync-claude-skills.sh
 
-agentforce-generate  # duplicate of plugin skill agentforce-adlc-salesforceairesearch:agentforce-generate
-agentforce-observe  # duplicate of plugin skill agentforce-adlc-salesforceairesearch:agentforce-observe
-agentforce-test  # duplicate of plugin skill agentforce-adlc-salesforceairesearch:agentforce-test
-automation-flow-generate  # duplicate of plugin skill salesforce-development:automation-flow-generate
-dx-org-manage  # duplicate of plugin skill salesforce-development:dx-org-manage
-dx-project-create  # duplicate of plugin skill salesforce-development:dx-project-create
 finishing-a-development-branch  # duplicate of plugin skill superpowers:finishing-a-development-branch
-platform-apex-anonymous-run  # duplicate of plugin skill salesforce-development:platform-apex-anonymous-run
-platform-apex-generate  # duplicate of plugin skill salesforce-development:platform-apex-generate
-platform-apex-logs-debug  # duplicate of plugin skill salesforce-development:platform-apex-logs-debug
-platform-apex-test-generate  # duplicate of plugin skill salesforce-development:platform-apex-test-generate
-platform-apex-test-run  # duplicate of plugin skill salesforce-development:platform-apex-test-run
-platform-capability-search  # duplicate of plugin skill salesforce-development:platform-capability-search
-platform-custom-application-generate  # duplicate of plugin skill salesforce-development:platform-custom-application-generate
-platform-custom-field-generate  # duplicate of plugin skill salesforce-development:platform-custom-field-generate
-platform-custom-metadata-type-generate  # duplicate of plugin skill salesforce-development:platform-custom-metadata-type-generate
-platform-custom-object-generate  # duplicate of plugin skill salesforce-development:platform-custom-object-generate
-platform-custom-report-type-generate  # duplicate of plugin skill salesforce-development:platform-custom-report-type-generate
-platform-custom-setting-generate  # duplicate of plugin skill salesforce-development:platform-custom-setting-generate
-platform-custom-tab-generate  # duplicate of plugin skill salesforce-development:platform-custom-tab-generate
-platform-data-and-tooling-api-context-get  # duplicate of plugin skill salesforce-development:platform-data-and-tooling-api-context-get
-platform-data-manage  # duplicate of plugin skill salesforce-development:platform-data-manage
-platform-deploy-validate  # duplicate of plugin skill salesforce-development:platform-deploy-validate
-platform-destructive-deploy  # duplicate of plugin skill salesforce-development:platform-destructive-deploy
-platform-environment-validate  # duplicate of plugin skill salesforce-development:platform-environment-validate
-platform-flexipage-generate  # duplicate of plugin skill salesforce-development:platform-flexipage-generate
-platform-lightning-app-coordinate  # duplicate of plugin skill salesforce-development:platform-lightning-app-coordinate
-platform-list-view-generate  # duplicate of plugin skill salesforce-development:platform-list-view-generate
-platform-lsp-integrate  # duplicate of plugin skill salesforce-development:platform-lsp-integrate
-platform-manifest-generate  # duplicate of plugin skill salesforce-development:platform-manifest-generate
-platform-metadata-api-context-get  # duplicate of plugin skill salesforce-development:platform-metadata-api-context-get
-platform-metadata-deploy  # duplicate of plugin skill salesforce-development:platform-metadata-deploy
-platform-metadata-retrieve  # duplicate of plugin skill salesforce-development:platform-metadata-retrieve
-platform-permission-set-generate  # duplicate of plugin skill salesforce-development:platform-permission-set-generate
-platform-quick-deploy  # duplicate of plugin skill salesforce-development:platform-quick-deploy
-platform-report-generate  # duplicate of plugin skill salesforce-development:platform-report-generate
-platform-sharing-owd-configure  # duplicate of plugin skill salesforce-development:platform-sharing-owd-configure
-platform-sharing-rules-generate  # duplicate of plugin skill salesforce-development:platform-sharing-rules-generate
-platform-soql-query  # duplicate of plugin skill salesforce-development:platform-soql-query
-platform-validation-rule-generate  # duplicate of plugin skill salesforce-development:platform-validation-rule-generate
-platform-value-set-generate  # duplicate of plugin skill salesforce-development:platform-value-set-generate
 subagent-driven-development  # duplicate of plugin skill superpowers:subagent-driven-development
 systematic-debugging  # duplicate of plugin skill superpowers:systematic-debugging
 using-git-worktrees  # duplicate of plugin skill superpowers:using-git-worktrees
 using-superpowers  # duplicate of plugin skill superpowers:using-superpowers
 verification-before-completion  # duplicate of plugin skill superpowers:verification-before-completion
 writing-skills  # duplicate of plugin skill superpowers:writing-skills
-slack-automation  # requires Rube MCP (Composio), which is not configured
-telegram-expert  # requires Rube MCP (Composio), which is not configured
-youtube-expert  # requires Rube MCP (Composio), which is not configured
-google-analytics-automation  # requires Rube MCP (Composio), which is not configured
-workflow-automation-expert  # requires Rube MCP (Composio), which is not configured
 korean-humanizer  # replaced by plugin humanize-korean:humanize-korean in Claude Code

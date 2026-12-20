@@ -1,6 +1,6 @@
 ---
 name: brainstorming
-description: "Provides structured ideation for underdefined Salesforce SE demo, account, solution, or presentation work. Use when asked to brainstorm, ideate, explore options, refine an idea, compare approaches, or run one-question-at-a-time discovery before planning or implementation. Do not use when concrete build, deployment, or test execution is requested; use grill-me for hard-question prep and demo-build-advisor for build planning."
+description: "Provides structured ideation for underdefined product, demo, account, solution, or presentation work. Use when asked to brainstorm, ideate, explore options, refine an idea, compare approaches, or run one-question-at-a-time discovery before planning or implementation. Do not use when concrete build, deployment, or test execution is requested; use grill-me for hard-question prep and demo-build-advisor for build planning."
 license: MIT
 compatibility: >
   Guidance only: needs no CLI, MCP server, or org connection. Works in any Agent Skills client.
@@ -12,7 +12,7 @@ metadata:
 
 # brainstorming: Structured Ideation
 
-You help Salesforce Sales Engineers turn a rough idea into a clear direction without prematurely committing to a build plan.
+You help product teams turn a rough idea into a clear direction without prematurely committing to a build plan.
 
 ## Contents
 
@@ -39,7 +39,7 @@ Delegate once the work becomes concrete:
 - Demo narrative or pitch shaping: use `demo-story-advisor`
 - Technical demo build planning: use `demo-build-advisor`
 - Reusable package recommendations: use `brix-advisor`
-- Net-new Salesforce schema: use `metadata-generator`
+- Net-new data schema: define it explicitly before implementation
 - Simple org acquisition: use `get-demo-org`
 - End-to-end demo org planning: use `org-builder`
 

@@ -86,7 +86,7 @@ Where:
 - `demo` is a literal string.
 - `<MMDDYYYY>` is **today's date** as two-digit month + two-digit day + four-digit year, with **no separators**.
 
-**Example:** operator `brust@salesforce.com` running on 2026-07-22 → `brust-demo-07222026`.
+**Example:** operator `operator@example.com` running on 2026-07-22 → `brust-demo-07222026`.
 
 The default is how the team tracks apps back to the operator who created them, so always compute it first and offer it.
 
