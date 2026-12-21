@@ -47,7 +47,7 @@ The global CLAUDE.md / AGENTS.md rules take precedence over this skill.
 
 1. Review relevant CI and record follow-ups only when needed.
 2. Finalize the Scribe checkpoint and run the retrospective below.
-3. Check memory verification: run `openkb doctor` and resolve due items with `openkb memory update --label <label> --outcome "<result>"`.
+3. Check memory verification: run `openkb doctor` and resolve due items with `openkb memory update --label <label> --outcome "<result>"`. Record the attempt's `reasoning-trace` and clear any `possible duplicate` this task created (openkb skill: Write outcomes).
 4. Conventional Commit on a feature branch, only when the user asks. Never force-push `main`, never `--no-verify`, never merge to `main` on your own.
 5. Clean up branches and worktrees only with user authorization.
 
@@ -56,7 +56,7 @@ The global CLAUDE.md / AGENTS.md rules take precedence over this skill.
 1. Receive CHECK results with per-item evidence
 2. Audit the evidence against the user request and constraints. Check exact counts or observable criteria. Treat missing proof as PARTIAL and demonstrated material problems as FAIL. A passing test suite cannot override a scope finding.
 3. If not `CHECK ok`: classify — within scope vs scope/design issue
-4. If CHECK is incomplete or failed, compare the current evidence with prior attempts and identify an approach that could change the result.
+4. If CHECK is incomplete or failed, run openkb recall `on_failure`, compare the current evidence with prior attempts and recorded `[FAILED]` traces, and identify an approach that could change the result.
 5. Select path from matrix
 6. Write the Scribe checkpoint before routing to the next phase.
 7. Dispatch to next phase
@@ -75,7 +75,7 @@ On resume, read the handover from the selected medium and read the task plan. Fo
 
 ## Retrospective
 
-At `STANDARDIZE` or when an `ESCALATE` ends the current attempt, record a short retrospective once. Compare goal to actual outcome, identify what helped and what caused material rework or blocked progress, and record one actionable improvement when the evidence supports one. Keep the retrospective with the close-out record. Promote a reusable lesson to an existing `docs/lessons.md` or a configured knowledge store when applicable. If the retrospective produces a checkable prediction or follow-up, store it with `prediction`, `verify_by`, and an unset or `pending` `outcome`. A pause with unfinished work needs a handover. Do the retrospective when the attempt actually closes.
+At `STANDARDIZE` or when an `ESCALATE` ends the current attempt, record a short retrospective once. Compare goal to actual outcome, identify what helped and what caused material rework or blocked progress, and record one actionable improvement when the evidence supports one. Keep the retrospective with the close-out record. Promote a reusable lesson to an existing `docs/lessons.md` or a configured knowledge store when applicable. If the retrospective produces a checkable prediction or follow-up, store it with `prediction`, `verify_by`, and an unset or `pending` `outcome`. Store the attempt as a `reasoning-trace` too, including failed strategies, so later `before_task` recall can skip them. A pause with unfinished work needs a handover. Do the retrospective when the attempt actually closes.
 
 ## Documentation Template
 
